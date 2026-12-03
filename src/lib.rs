@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-app-switcher: app switcher component model.
 //!
 //! Real implementation: switchers, events, validation, deterministic storage.
