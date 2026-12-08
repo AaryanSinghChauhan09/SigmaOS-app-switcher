@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     let wins = app_switcher::live_windows();
     let desks = app_switcher::live_desktops();

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-app-switcher — window inventory & switch modeling.
 //!
 //! Parses `wmctrl -l`/`-d` output into windows/desktops and
