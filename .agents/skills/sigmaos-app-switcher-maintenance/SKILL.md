@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-switcher-maintenance
-description: Maintain SigmaOS-app-switcher (system): app switcher
+description: "Maintain SigmaOS-app-switcher (system): app switcher"
 ---
 
 # SigmaOS-app-switcher Maintenance & Parity Skill
