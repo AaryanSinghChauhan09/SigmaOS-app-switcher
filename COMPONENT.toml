@@ -3,7 +3,7 @@ name = "SigmaOS-app-switcher"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "app switcher"
+description = "SigmaOS-app-switcher — Desktop component for SigmaOS."
 upstream = []
 
 [contract]
