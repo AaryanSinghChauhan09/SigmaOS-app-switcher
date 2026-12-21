@@ -7,7 +7,7 @@ description = "window inventory & switch modeling"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-app-switcher"]
 depends_on = []
 
 [maturity]
