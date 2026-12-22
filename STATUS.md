@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** app switcher
+- **Description:** window inventory & switch modeling
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-app-switcher` · Version `0.1.0` · Kind `desktop` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

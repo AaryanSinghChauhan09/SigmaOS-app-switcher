@@ -1,6 +1,6 @@
 # SigmaOS-app-switcher
 
-- **Description:** SigmaOS-app-switcher — Desktop component for SigmaOS.
+- **Description:** window inventory & switch modeling
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~207 non-empty LOC
 - **Tests:** `tests/` present
