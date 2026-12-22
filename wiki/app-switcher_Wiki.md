@@ -4,7 +4,7 @@ app switcher
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-app-switcher`
 - **Maturity:** Implemented
 - **Language:** rust
 
